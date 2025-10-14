@@ -1,0 +1,28 @@
+{
+  "@@locale": "fr",
+  "appName": "X \nGym",
+  "welcomeBack": "Bon retour ! \n Guerrier.",
+  "loginDescription": "Veuillez vous connecter pour continuer",
+  "login": "Connexion",
+  "createAccount": "Créer un compte",
+  "forgotPassword": "Mot de passe oublié ?",
+  "email": "Email",
+  "password": "Mot de passe",
+    "noAccount": "Aucun compte pour le moment ?",
+  "enterTheGym": "ENTRER DANS X GYM",
+  "registerDescription": "Façonne ton corps. Crée ta légende.",
+  "signUp": "REJOINS LE X GYM",
+  "agreeTerms": "J’accepte les Termes et Conditions",
+  "orRegisterWith": "Ou inscris-toi avec",
+  "alreadyHaveAccount": "Tu as déjà un compte ?",
+  "verifyEmail": "Vérifie ton e-mail pour confirmer ! 📧",
+  "success": "Succès",
+    "resetPassword": "Reinitialiser le mot de passe",
+  "resetPasswordDescription": "Entrez votre e-mail pour recevoir un lien de réinitialisation du mot de passe",
+  "sendResetLink": "Envoyer le lien de réinitialisation",
+  "resetEmailSent": "Email de réinitialisation du mot de passe envoyé",
+  "backToLogin": "Retour à la connexion",
+   "confirmPassword": "Confirmer le mot de passe",
+  "error": "Erreur"
+
+}

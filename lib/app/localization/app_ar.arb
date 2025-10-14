@@ -1,0 +1,28 @@
+{
+  "@@locale": "ar",
+  "appName": "X \nGym",
+  "welcomeBack": " مرحباً بعودتك! \n أيها المحارب.",
+  "loginDescription": "الرجاء تسجيل الدخول لمتابعة",
+  "login": "تسجيل الدخول",
+  "createAccount": "إنشاء حساب",
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+    "noAccount": "لا تملك حساباً؟",
+  "enterTheGym": " X GYM ادخل إلى الصالة ",
+  "registerDescription": "ابنِ جسدك، ابنِ أسطورتك.",
+  "signUp": "انضم إلى صالة X GYM",
+  "agreeTerms": "أوافق على الشروط والأحكام",
+  "orRegisterWith": "أو سجل باستخدام",
+  "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+  "verifyEmail": "تحقق من بريدك الإلكتروني للتأكيد! 📧",
+  "success": "نجاح",
+    "resetPassword": "إعادة تعيين كلمة المرور",
+  "resetPasswordDescription": "أدخل بريدك الإلكتروني لتلقي رابط إعادة تعيين كلمة المرور",
+  "sendResetLink": "إرسال رابط إعادة التعيين",
+  "resetEmailSent": "تم إرسال بريد إلكتروني لإعادة تعيين كلمة المرور",
+  "backToLogin":  "العودة إلى تسجيل الدخول",
+   "confirmPassword": "تأكيد كلمة المرور",
+  "error": "خطأ"
+
+}
